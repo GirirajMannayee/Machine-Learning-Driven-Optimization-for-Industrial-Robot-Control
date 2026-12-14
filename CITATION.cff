@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Machine Learning-Driven Optimization for Industrial Robot Control and Autonomous Motion Planning Using Python: code and data"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+authors:
+  - family-names: Mannayee
+    given-names: Giriraj
+    affiliation: "Vellore Institute of Technology (VIT), Vellore, India"
+    email: m.giriraj@vit.ac.in
+  - family-names: Grandhi
+    given-names: Moulika
+    affiliation: "Vellore Institute of Technology (VIT), Vellore, India"
+keywords: [robot control, inverse kinematics, motion planning, Gaussian process, Bayesian optimization, RRT*]
+preferred-citation:
+  type: article
+  title: "Machine Learning-Driven Optimization for Industrial Robot Control and Autonomous Motion Planning Using Python"
+  authors:
+    - family-names: Mannayee
+      given-names: Giriraj
+    - family-names: Grandhi
+      given-names: Moulika
+  journal: "Frontiers in Artificial Intelligence"
+  year: 2026
+  status: submitted
