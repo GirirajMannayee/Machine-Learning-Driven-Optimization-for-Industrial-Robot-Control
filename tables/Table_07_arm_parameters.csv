@@ -1,0 +1,7 @@
+Element,Parameter,Value,Parameter ,Value ,Remarks
+Link 1,Length l1,0.45 m,Mass m1,4.5 kg,Nominal model: −10 % mass and inertia
+Link 2,Length l2,0.35 m,Mass m2,2.8 kg,Nominal model: +10 % mass and inertia
+Centres of mass,lc1 = l1/2,0.225 m,lc2 = l2/2,0.175 m,"Uniform slender links, I = m l²/12"
+Payload,Training value,1.5 kg,Test range,0–3 kg,Point mass at tip; absent from nominal model
+Viscous friction,Fv1,1.2 N·m·s/rad,Fv2,0.8 N·m·s/rad,Absent from nominal model
+Coulomb friction,Fc1,1.5 N·m,Fc2,1.0 N·m,tanh(q̇/0.01) smoothing

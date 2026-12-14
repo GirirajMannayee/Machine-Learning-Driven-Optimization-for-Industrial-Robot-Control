@@ -1,0 +1,7 @@
+Model,Input → output,Architecture / kernel,Training / acquisition,Data budget,Remarks
+MLP inverse kinematics,9 → 12 (sin/cos of q),"256-256-128, ReLU","Adam, lr 10⁻³, batch 256, early stopping",60 000 poses,Ensures continuous targets for revolute joints
+MLP residual dynamics,6 → 2 (Δτ),"128-128, tanh","Adam, lr 10⁻³, batch 256, early stopping",22000 samples,Inference coded as dense NumPy forward pass
+GP residual dynamics,6 → 1 per joint,ARD-RBF + white noise,"Marginal-likelihood fit, 1 restart",800 samples,Exact GP; batched mean used online
+Learned sampler,"Start, goal, obstacles → q",k-NN (k = 5) + Gaussian kernel,"Bandwidth 0.12 rad, 50 % mixing",150 oracle paths,Uniform sampling retained for completeness
+Bayesian optimiser,6 log-gains → J,GP Matérn-5/2 + noise,"Expected improvement, 3000 candidates",8 LHS + 32 EI,"Search box: Kp 50–2000, Ki 1–1000, Kd 2–200"
+Genetic algorithm,6 log-gains → J,"Population 8, 5 generations","Tournament, blend crossover, 30 % mutation",40 evaluations,Elitism of two individuals

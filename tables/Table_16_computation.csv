@@ -1,0 +1,7 @@
+Module,Operation,Median latency (ms),Real-time budget,Budget used (%),Offline training (s)
+PID,Control step,0.0075,1 ms (1 kHz),0.8,—
+CTC,Control step,0.0647,1 ms (1 kHz),6.5,—
+CTC + MLP residual,Control step,0.3702,1 ms (1 kHz),37.0,36
+CTC + GP residual,Control step,0.3329,1 ms (1 kHz),33.3,120
+Hybrid IK (MLP + DLS),One pose,1.73,8 ms (125 Hz),21.6,78
+LS-RRT*,First feasible path,10.8,100 ms (re-plan),10.8,Oracle library built offline

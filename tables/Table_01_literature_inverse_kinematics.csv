@@ -1,0 +1,10 @@
+Study,Method,Robot / application,Role of learning,Shared element with this study,Difference in this study
+"(Omisore et al., 2018)",Deeply learnt DLS,Snake-like robots,Learning embedded in the DLS iteration,Learning combined with damped least squares,Learning used only for the initial guess; DLS unchanged
+"(Wang et al., 2021)",Deep-learning DLS,Redundant robots,Network assists the DLS solution,DLS as final solver,Six-axis UR5 with branch-restricted sampling
+"(Wang et al., 2020a)",Gaussian DLS with learned step size,Redundant robots,ML selects the step size,Learning improves DLS convergence,Fixed damping; learning changes the seed instead
+"(Aydogmus and Boztas, 2024)",Bayesian-optimized deep network,Humanoid robotic arm,Direct singularity-free IK mapping,Neural pose-to-joint regression,Network output refined numerically to 0.1 mm
+"(Yu and Tan, 2025)",Deep reinforcement learning + DLS,7-DOF arm,Policy combined with DLS,Hybrid learned–numerical solver,"Supervised MLP, paired comparison with multi-start DLS"
+"(Ren and Ben-Tzvi, 2020)",Generative adversarial networks,Robotic manipulator,Learns inverse kinematics and dynamics,Learned kinematic mapping,"Accuracy, iterations and time reported per pose"
+"(Bai et al., 2021)",FOA-optimized BP network,Industrial robot,Direct IK prediction,Neural IK estimate,Direct estimate shown to be insufficient alone
+"(Kramar et al., 2022)",Artificial neural network,Anthropomorphic manipulator (SAR-401),Direct IK prediction,Pose features as network input,Continuous 6D rotation and sin/cos joint encoding
+"(Raja et al., 2019)",Learning framework,Highly redundant mobile manipulator,Learned IK for redundancy,Learning for IK initialization,Non-redundant arm; failure modes quantified

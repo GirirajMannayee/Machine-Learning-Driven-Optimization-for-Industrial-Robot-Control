@@ -1,0 +1,9 @@
+Study,Method,Controller / application,Search strategy,Shared element with this study,Difference in this study
+"(Hultmann Ayala and dos Santos Coelho, 2012)",Multi-objective genetic algorithm,"PID, robotic manipulator",Population-based search,PID tuning of a manipulator,GA used as a baseline at an equal budget
+"(Kim et al., 2008)",Constrained particle swarm optimization,Robust PID,"Population-based, constrained",Robustness considered in tuning,Robustness absent from J; boundary optimum reported
+"(Khosravi et al., 2022)",Bayesian optimization,Cascade controllers,"Surrogate-based, performance-driven",BO for controller gains,"Six-gain joint-space PID, 10 seeds"
+"(Khosravi et al., 2023)",Constrained Bayesian optimization,Cascade controllers,Safety-aware surrogate search,Safety concern in tuning,Unconstrained EI; constraint need identified
+"(König et al., 2023)",Safe risk-averse BO,Controller tuning,Risk-averse acquisition,Data-efficient tuning,"Expected improvement, paired optimizer comparison"
+"(Berkenkamp et al., 2023)",BO with safety constraints,Robotics parameter tuning,Safe exploration,BO in robotics,"Simulation-only, no safe-set construction"
+"(Nobar et al., 2025)",Guided BO with digital twin,Controller tuning,Twin-assisted surrogate,Simulation supports tuning,Simulation is the only evaluation source
+"(Calandra et al., 2016)",Bayesian optimization,Gait learning under uncertainty,Surrogate-based search,Few evaluations for robot learning,"Deterministic simulated objective, statistical tests over seeds"

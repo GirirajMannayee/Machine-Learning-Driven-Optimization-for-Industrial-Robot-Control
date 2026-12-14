@@ -1,0 +1,5 @@
+Controller,Mean_RMSE_mrad,Worst_RMSE_mrad,Worst_case_condition,RMSE_at_trained_payload_mrad,Spread_max_over_min
+PID,41.79,76.81,"3.0 kg, 1.50x",40.56,3.4
+CTC,60.65,139.51,"3.0 kg, 1.50x",57.58,5.6
+CTC + MLP residual,14.23,40.03,"3.0 kg, 1.50x",2.65,24.4
+CTC + GP residual,16.83,65.62,"3.0 kg, 1.50x",2.97,26.9
