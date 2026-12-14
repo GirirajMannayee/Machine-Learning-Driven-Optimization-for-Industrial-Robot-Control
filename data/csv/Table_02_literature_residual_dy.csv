@@ -1,0 +1,9 @@
+Study,Method,Robot / application,Role of learning,Shared element with this study,Difference in this study
+"(Han et al., 2020)",Time-delay estimation CTC + adaptive RBF compensator,Rehabilitation exoskeleton,Online neural compensation,CTC with learned compensation term,"Offline-trained MLP/GP residual, paired Monte Carlo evaluation"
+"(Shen et al., 2022)",Adaptive RBFNN + computed-torque control,Manipulator joint with friction model,Adaptive approximation of friction and uncertainty,Friction as dominant residual,"Friction learned implicitly, identified through ARD relevance"
+"(Soriano et al., 2020)",Cascade neural network + PD control,Robot manipulator,Compensation of PD control,Neural correction of a classical law,Comparison against a high-gain PID baseline
+"(Zhang et al., 2020)",RBF network + PD control,Manipulator,Gravity and inertia compensation,Compensation of inertia error,Payload extrapolation tested on a 35-point grid
+"(Tao et al., 2024)",BLL residual prediction,Industrial robot inverse dynamics,Hybrid model residual prediction,Rigid-body model plus learned residual,"Residual used in closed-loop tracking, not only prediction"
+"(Giacomuzzo et al., 2024)",Physics-informed GP regression,Robot inverse dynamics identification,Black-box estimator with physics prior,GP regression of dynamics,Exact ARD-GP with predictive-interval coverage reported
+"(Koryakovskiy et al., 2018)",Reinforcement learning,Model–plant mismatch compensation,Learned corrective action,Compensation of plant–model mismatch,Supervised residual learning with statistical testing
+"(Nguyen-Tuong et al., 2009)",Local GP regression,Robot model learning,Fast local dynamics models,GP model learning for control,"Global exact GP on 800 samples, compared with an MLP"

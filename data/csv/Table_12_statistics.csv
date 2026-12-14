@@ -1,0 +1,7 @@
+Comparison,Median_paired_diff_mrad,Wilcoxon_W,p_Holm,Cliffs_delta,CI
+CTC + MLP residual vs CTC,-50.08,0,1.12e-08,-1.0,"[-1.000, -1.000]"
+CTC + GP residual vs CTC,-49.84,0,1.12e-08,-1.0,"[-1.000, -1.000]"
+CTC + MLP residual vs PID,-31.56,0,1.12e-08,-1.0,"[-1.000, -1.000]"
+CTC + GP residual vs PID,-30.37,0,1.12e-08,-1.0,"[-1.000, -1.000]"
+CTC vs PID,18.09,0,1.12e-08,0.964,"[0.909, 1.000]"
+CTC + MLP residual vs CTC + GP residual,-0.51,1,1.12e-08,-0.204,"[-0.287, -0.173]"

@@ -1,0 +1,9 @@
+Study,Method,Robot / application,Role of learning or heuristic,Shared element with this study,Difference in this study
+"(Qureshi et al., 2021)",Motion planning networks,Learning-based and classical planners,Neural sample generation,Learned bias inside sampling-based planning,"Non-parametric k-NN density, no network training"
+"(Johnson et al., 2023)",Transformer sampling dictionaries,Generalizable robot motion planning,Learned sampling dictionary,Problem-conditioned sampling,Recurring pick-and-place zones exploited
+"(Carvalho et al., 2025)",Diffusion models,Robot motion planning,Learned and adapted motion priors,Prior experience guides planning,Uniform component retained for completeness
+"(Power and Berenson, 2024)",Learned trajectory sampling distribution,Model predictive control,Generalizable sampling distribution,Learned sampling distribution,Used in RRT* rather than MPC
+"(Kang et al., 2019)",Goal-oriented sampling,Manipulator motion planning,Heuristic sampling bias,Biased sampling for manipulators,Bias learned from oracle solutions
+"(Ding et al., 2023)",Path-expansion heuristic sampling,Robot path planning (RRT*),Heuristic sampling bias,Improved RRT* sampling,Anytime cost and success curves reported
+"(Gammell et al., 2020)",Batch informed trees,Asymptotically optimal anytime search,Informed (heuristic) sampling,Anytime optimality,Learned rather than informed subset
+"(Das and Yip, 2020)",Learned proxy collision detection,Robot motion planning,Learned collision checker,Learning to cut planning cost,Exact collision checking; cost counted per query

@@ -1,0 +1,7 @@
+Item,Setting,Scope,Value 1,Value 2,Remarks
+Software,Python 3.13; NumPy 2.5.3; SciPy 1.18.1; scikit-learn 1.9.1; Matplotlib 3.11.2,All experiments,Open-source stack,Single-thread timing,"Two-core cloud CPU, no GPU"
+Integrator,"Fixed-step RK4, zero-order-hold torque",Control experiments,Δt = 1 ms (1 kHz),Simulated time 10 s per trial,First 1 s excluded from metrics
+Sensor noise,Gaussian on q and q̇,Control experiments,σq = 1×10⁻⁴ rad,σq̇ = 1×10⁻³ rad/s,Acceleration noise 0.05 rad/s² in training data
+Actuator limits,Torque saturation,Control experiments,|τ1| ≤ 120 N·m,|τ2| ≤ 60 N·m,Applied to every controller
+Monte Carlo design,Paired random conditions,Tracking (Section 4.3),30 trials,"Payload U(1, 2) kg; friction ×U(0.8, 1.2)","Speed ×U(0.8, 1.2); random phase"
+Planning benchmark,Oracle-verified problems,Planning (Section 4.5),60 feasible problems,"Oracle: PRM, 2000 nodes, k = 15",67 infeasible draws discarded

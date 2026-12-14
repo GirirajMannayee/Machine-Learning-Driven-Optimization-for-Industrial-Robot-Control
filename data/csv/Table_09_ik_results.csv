@@ -1,0 +1,5 @@
+Method,Success rate (%),Median position error (mm),95th-pct position error (mm),Mean DLS iterations,Solve time median / P95 (ms)
+DLS (home seed),85.4,0.0582,130.27,34.1,2.66 / 42.97
+DLS (5 random restarts),97.4,0.05,0.098,34.4,2.60 / 41.48
+MLP only,0.0,69.237,311.109,0.0,0.55 / 0.80
+MLP + DLS (hybrid),97.6,0.0516,0.099,12.3,1.73 / 16.63
